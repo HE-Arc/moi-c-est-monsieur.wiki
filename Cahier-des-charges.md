@@ -12,7 +12,8 @@ sensibilisation à la stigmatisation des ingénieurs, trop souvent mise sous sil
 
 **Objectifs :**
 
-- Jeu de carte d'attaque/riposte verbale
-- Sensibilisation à la stigmatisation des ingénieurs
+- Implémenter les règles du jeu de cartes "Moi c'est madame"
+- Afficher des messages éducatifs lorsqu'une mauvaise réponse est donnée
+- Rediriger le joueur sur une page de victoire/défaite en fonction de son score, interprété par rapport à une difficulté choisie
 
 
