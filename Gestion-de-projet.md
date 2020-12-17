@@ -1,4 +1,4 @@
-# Extreme Programming
+## Extreme Programming
 
 Pour plusieurs issues et parties du projet nous avons fait du extreme programming. 
 
